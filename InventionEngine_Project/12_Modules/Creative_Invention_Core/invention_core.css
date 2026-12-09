@@ -1,0 +1,6 @@
+/* Creative Invention Core — concept card styles (placeholder) */
+.ie-concept-card {
+  background: #17203a; border: 1px solid #33436b; border-radius: 12px;
+  padding: 16px; margin-bottom: 12px;
+}
+.ie-concept-card h4 { margin: 0 0 8px; color: #cdd9f5; }

@@ -1,0 +1,6 @@
+/* Engineering Intelligence — registry table styles (placeholder) */
+.ie-registry-table { width: 100%; border-collapse: collapse; color: #d6e0f5; font-size: 13px; }
+.ie-registry-table th, .ie-registry-table td {
+  border: 1px solid #33436b; padding: 8px 10px; text-align: left;
+}
+.ie-registry-table th { background: #1d2a4a; }

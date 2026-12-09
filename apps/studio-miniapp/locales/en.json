@@ -1,0 +1,191 @@
+{
+  "app": {
+    "title": "Invention Engine Studio"
+  },
+  "brand": {
+    "link": "One Gay Unicorn — studio",
+    "tagline": "MAKE THE UNTHINKABLE VISIBLE"
+  },
+  "studio": {
+    "live": "STUDIO LIVE",
+    "eyebrow": "IDEAS, MEET THEIR FIRST FORM",
+    "workbench": "Invention image studio",
+    "title": "Invention engine",
+    "subtitle": "Describe what doesn’t exist yet. Give it a visual starting point.",
+    "footer": "A starting point for your imagination — not a technical specification.",
+    "credits": "AI image generation uses platform credits."
+  },
+  "theme": {
+    "aria": "Change color theme"
+  },
+  "stage": {
+    "label": "VISUALIZER / LIVE",
+    "ready": "READY FOR A NEW IDEA",
+    "emptyTitle": "Your next idea, pictured.",
+    "emptyBody": "A concept render will appear here",
+    "imageAlt": "Generated invention concept",
+    "fullscreen": "Toggle fullscreen",
+    "download": "Download image",
+    "share": "Share image",
+    "generated": "CONCEPT RENDER READY",
+    "complete": "RENDER COMPLETE",
+    "idle": "AWAITING PROMPT",
+    "generating": "CREATING YOUR IMAGE…",
+    "noImage": "Generate an image before exporting it.",
+    "downloadError": "Couldn’t download this image. Try sharing or opening it from the gallery.",
+    "linkCopied": "Image link copied.",
+    "shareUnavailable": "Sharing isn’t available here. Try downloading the image.",
+    "shareError": "Couldn’t share this image right now.",
+    "fullscreenError": "Fullscreen isn’t available on this device."
+  },
+  "mode": {
+    "orbit": "ORBIT",
+    "field": "FIELD",
+    "blueprint": "BLUEPRINT",
+    "focus": "FOCUS"
+  },
+  "style": {
+    "label": "LOOK",
+    "photo": "Photoreal",
+    "concept": "Concept art",
+    "blueprint": "Blueprint",
+    "patent": "Patent drawing",
+    "cyberpunk": "Cyberpunk",
+    "medical": "Medical device",
+    "quantum": "Quantum visual"
+  },
+  "prompt": {
+    "label": "Describe your invention",
+    "placeholder": "A wearable translator that turns sign language into soft light…",
+    "hint": "Specific details help shape the concept.",
+    "generate": "GENERATE IMAGE",
+    "generating": "CREATING IMAGE…",
+    "empty": "Add a short description of your invention first.",
+    "success": "Your image is ready and saved to your gallery."
+  },
+  "gallery": {
+    "eyebrow": "YOUR IDEA ARCHIVE",
+    "title": "Saved renders",
+    "subtitle": "Your generated concepts, ready to revisit.",
+    "emptyTitle": "Nothing in the archive yet",
+    "emptyBody": "Generate an image and it will be saved here for next time.",
+    "start": "BACK TO STUDIO",
+    "use": "OPEN IN STUDIO",
+    "delete": "REMOVE",
+    "saveError": "Image created, but it couldn’t be saved to your gallery.",
+    "loadError": "Couldn’t load your saved gallery right now."
+  },
+  "connect": {
+    "eyebrow": "OPTIONAL ACCOUNT LINK",
+    "title": "GitHub connect",
+    "subtitle": "Check a personal access token and show the linked GitHub account.",
+    "cardTitle": "Connect with a token",
+    "body": "Paste a GitHub personal access token. We check it directly with GitHub and keep it only in this open session.",
+    "profile": "ONE GAY UNICORN ON GITHUB ↗",
+    "tokenLabel": "PERSONAL ACCESS TOKEN",
+    "tokenPlaceholder": "github_pat_…",
+    "verify": "VERIFY TOKEN",
+    "security": "Never paste a token with permissions you don’t need. The token is not saved by this app.",
+    "disconnect": "CLEAR SESSION CONNECTION",
+    "tokenRequired": "Paste a GitHub token to verify it.",
+    "checking": "CHECKING…",
+    "connected": "Connected to GitHub as {name}.",
+    "invalidToken": "GitHub didn’t accept that token. Check it and try again.",
+    "failed": "Couldn’t reach GitHub. Please try again in a moment."
+  },
+  "nav": {
+    "aria": "Main navigation",
+    "studio": "STUDIO",
+    "gallery": "GALLERY",
+    "connect": "CONNECT"
+  },
+  "analysis": {
+    "aria": "Prompt analysis",
+    "idLabel": "INVENTION ID",
+    "wordsLabel": "PROMPT WORDS",
+    "domainsLabel": "DETECTED DOMAINS",
+    "general": "GENERAL"
+  },
+  "offline": {
+    "eyebrow": "BROWSER-LOCAL IDEA ASSISTANT",
+    "title": "Brainstorm offline",
+    "badge": "ON DEVICE",
+    "description": "Download a small language model once, then explore invention ideas in your browser. The first download needs internet; model files stay in browser cache when available.",
+    "modelLabel": "LOCAL MODEL",
+    "modelAria": "Choose a downloadable offline language model",
+    "smallModel": "SmolLM2 · 135M (small download)",
+    "largeModel": "SmolLM2 · 360M (richer ideas)",
+    "download": "DOWNLOAD MODEL",
+    "run": "BRAINSTORM",
+    "firstDownload": "Choose a model. The first download needs internet access.",
+    "loadingLibrary": "Loading the local AI runtime…",
+    "downloading": "Downloading model files. Keep this page open…",
+    "downloadProgress": "Downloading model: {percent}%",
+    "ready": "Model is ready on this device.",
+    "thinking": "Generating an idea on this device…",
+    "complete": "Offline brainstorm complete. Review the idea before using it.",
+    "added": "Idea added to your prompt.",
+    "promptRequired": "Describe an invention idea first.",
+    "modelError": "Couldn’t load this model. Check storage space and try again.",
+    "networkNeeded": "This model needs its first download while online. Reconnect and try again.",
+    "addToPrompt": "ADD IDEA TO PROMPT"
+  },
+  "cloud": {
+    "eyebrow": "CLOUD AI MODEL STUDIO",
+    "title": "Choose a cloud model",
+    "badge": "ONLINE",
+    "description": "Choose from account models in Miniapps. On GitHub Pages, use the browser-local assistant below because cloud access requires the Miniapps runtime.",
+    "modelLabel": "CLOUD MODEL",
+    "modelAria": "Choose a cloud AI model",
+    "searchLabel": "Search available cloud models",
+    "searchPlaceholder": "Search models…",
+    "loading": "Loading available models…",
+    "standaloneOption": "Cloud models need the Miniapps app",
+    "errorOption": "Models could not be loaded",
+    "noModels": "No text models available",
+    "noMatches": "No models match this search",
+    "refresh": "REFRESH MODELS",
+    "run": "BRAINSTORM ONLINE",
+    "loadingStatus": "Checking models available to your account…",
+    "noModelsStatus": "No text models are currently available to this account.",
+    "noMatchesStatus": "No available models match your search.",
+    "readyStatus": "Models are ready. Choose one to brainstorm online.",
+    "loadError": "Couldn’t load the cloud model list. Check your connection and try again.",
+    "runtimeRequired": "Cloud AI needs the Miniapps runtime and is unavailable on this GitHub Pages site. Use the browser-local assistant below.",
+    "promptRequired": "Describe an invention idea first.",
+    "chooseModel": "Choose an available model first.",
+    "unavailable": "Cloud AI isn’t available in this app right now.",
+    "thinking": "Brainstorming with the selected cloud model…",
+    "complete": "Cloud brainstorm complete. Review the idea before using it.",
+    "creditsError": "This model needs more credits. Check your balance and try again.",
+    "signInError": "Sign in to use cloud AI, then try again.",
+    "runError": "Couldn’t get a response from this model. Choose another model or try again."
+  },
+  "publish": {
+    "title": "PUBLISH THIS APP",
+    "description": "Push the app files to the One Gay Unicorn repository in one commit, then enable GitHub Pages. Use a fine-grained token with repository Contents and Pages access.",
+    "push": "PUSH FILES + COMMIT",
+    "enablePages": "ENABLE PAGES",
+    "ready": "Target: github.com/onegayunicorn/Invention-Engine-Studio · branch main",
+    "tokenRequired": "Verify a GitHub token or paste one above first.",
+    "readingFiles": "Preparing app files for GitHub…",
+    "committing": "Creating a single repository commit…",
+    "success": "App files committed. Repository: {url}",
+    "permissionError": "GitHub refused this operation. Check token permissions, repository access, and the main branch.",
+    "failure": "Couldn’t publish right now. Check your connection and try again.",
+    "pagesStarting": "Setting up GitHub Pages…",
+    "pagesSuccess": "GitHub Pages is enabled. Launch page: {url}",
+    "pagesError": "Pages setup failed. Check token Pages permissions and repository settings."
+  },
+  "pwa": {
+    "install": "INSTALL APP",
+    "installError": "Couldn’t open the install prompt. Use your browser’s install option instead."
+  },
+  "error": {
+    "aiUnavailable": "Image generation isn’t available right now. Please try again later.",
+    "aiUnavailableStandalone": "Image generation needs the Miniapps app runtime, so it isn’t available on this standalone GitHub Pages site. Open the app inside Miniapps to render concepts, or use the browser-local assistant below.",
+    "credits": "Not enough credits for this image. Please check your balance.",
+    "signIn": "Please sign in to generate an image.",
+    "generation": "We couldn’t create that image. Try a different description."
+  }
+}

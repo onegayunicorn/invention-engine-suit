@@ -1,0 +1,16 @@
+{
+  "model_id": "SIM-0001",
+  "status": "PLACEHOLDER",
+  "units": {
+    "length": "mm",
+    "force": "N",
+    "temperature": "C"
+  },
+  "parameters": {
+    "placeholder_parameter": 0.0
+  },
+  "boundary_conditions": [],
+  "materials": [],
+  "outputs_expected": [],
+  "note": "Replace with real inputs. Simulation results are [CALCULATED], not experimental evidence."
+}

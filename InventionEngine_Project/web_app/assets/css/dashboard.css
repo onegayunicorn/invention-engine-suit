@@ -1,0 +1,36 @@
+/* Dashboard hero + grids */
+.hero {
+  padding: 28px 26px; border-radius: 16px; margin-bottom: 22px;
+  background: linear-gradient(135deg, #16233f 0%, #101828 60%, #0d1422 100%);
+  border: 1px solid var(--border);
+}
+.hero h1 { margin: 0 0 8px; font-size: 26px; }
+.hero p { color: var(--muted); margin: 0 0 14px; max-width: 720px; }
+.hero .principle {
+  font-family: monospace; font-size: 13px; color: var(--accent-2);
+  background: #0b1220; padding: 8px 12px; border-radius: 8px; display: inline-block;
+}
+
+.section-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.section-card {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+  padding: 16px; color: var(--text); display: block;
+}
+.section-card:hover { border-color: var(--accent); }
+.section-head { display: flex; align-items: baseline; gap: 10px; }
+.section-id { font-family: monospace; color: var(--accent-2); }
+.section-card h3 { margin: 0; font-size: 16px; }
+.section-card p { color: var(--muted); font-size: 13.5px; }
+.section-types { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.command-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.command-card {
+  text-align: left; background: var(--panel); border: 1px solid var(--border);
+  border-radius: 12px; padding: 14px; color: var(--text); cursor: pointer;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.command-card:hover { border-color: var(--accent-2); }
+.command-name { font-family: monospace; color: var(--accent-2); font-weight: 700; }
+.command-fn { color: var(--muted); font-size: 13px; }
+
+.section-types code { margin: 0; }

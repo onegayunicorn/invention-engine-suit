@@ -1,0 +1,13 @@
+{
+  "name": "invention-engine-project",
+  "version": "0.1.0",
+  "description": "Invention Engine Master Identity workspace: documents, modules and dashboard web app.",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "tree": "tree -L 3 -o DIRECTORY_TREE.txt"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {},
+  "devDependencies": {}
+}

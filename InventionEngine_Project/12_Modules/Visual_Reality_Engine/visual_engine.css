@@ -1,0 +1,7 @@
+/* Visual Reality Engine — gallery and mode-tab styles (placeholder) */
+.ie-mode-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.ie-mode-tab {
+  padding: 6px 12px; border: 1px solid #33436b; border-radius: 999px;
+  background: #17203a; color: #cdd9f5; font-size: 12px;
+}
+.ie-render-frame { border: 1px dashed #475467; border-radius: 10px; padding: 12px; color: #98a2b3; }

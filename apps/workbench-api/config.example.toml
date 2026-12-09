@@ -1,0 +1,7 @@
+[server]
+host = "127.0.0.1"
+port = 8765
+[storage]
+database = "data/invention_engine.sqlite3"
+[integrity]
+default_claim_classification = "UNKNOWN"

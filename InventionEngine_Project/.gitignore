@@ -1,0 +1,9 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+node_modules/
+# Build output (this project ships source placeholders)
+dist/
+build/
+*.log

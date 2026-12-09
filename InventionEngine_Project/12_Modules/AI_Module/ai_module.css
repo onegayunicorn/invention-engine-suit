@@ -1,0 +1,12 @@
+/* Invention Engine — AI_Module styles (placeholder) */
+.ie-ai-panel {
+  background: #151f33;
+  border: 1px solid #31405f;
+  border-radius: 10px;
+  padding: 16px;
+}
+.ie-ai-result { border-left: 3px solid #7aa2ff; padding-left: 12px; color: #d6e0f5; }
+.ie-ai-badge {
+  display: inline-block; padding: 2px 8px; border-radius: 999px;
+  background: #223055; color: #9dbbff; font-size: 12px; font-family: monospace;
+}

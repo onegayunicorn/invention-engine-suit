@@ -1,0 +1,25 @@
+/* Invention Engine — Core_Module base styles (placeholder) */
+:root {
+  --ie-bg: #101828;
+  --ie-panel: #1b2437;
+  --ie-border: #2e3a52;
+  --ie-text: #e6ebf5;
+  --ie-muted: #98a2b3;
+  --ie-accent: #4e7ff5;
+}
+.ie-core-card {
+  background: var(--ie-panel);
+  border: 1px solid var(--ie-border);
+  border-radius: 10px;
+  padding: 16px;
+  color: var(--ie-text);
+}
+.ie-core-btn {
+  background: var(--ie-accent);
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+.ie-core-tree li { color: var(--ie-muted); font-family: monospace; }

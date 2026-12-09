@@ -1,0 +1,11 @@
+{
+  "name": "invention-engine-unified-suite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unified Invention Engine suite: constitution document scaffold, studio PWA, local workbench API, visualizer and reference snapshots.",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "python3 test_pack/run_checks.py",
+    "workbench": "python3 apps/workbench-api/run.py"
+  }
+}

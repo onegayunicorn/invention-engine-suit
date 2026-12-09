@@ -1,0 +1,9 @@
+/* Visual Truth Protocol table */
+.truth-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.truth-table th, .truth-table td {
+  border: 1px solid var(--border); padding: 10px 12px; text-align: left;
+}
+.truth-table th { background: #1d2a4a; color: #cdd9f5; }
+.truth-table td:first-child { font-family: monospace; color: var(--accent-2); white-space: nowrap; }
+.deliverable-list { display: grid; gap: 8px; }
+.deliverable-list div { background: var(--panel-2); border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; }

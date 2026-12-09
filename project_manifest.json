@@ -1,0 +1,48 @@
+{
+  "suite_id": "IES-2026.12",
+  "title": "Invention Engine Unified Suite",
+  "created_date": "2026-12-09",
+  "governing_principle": "Never sacrifice truth for visual impressiveness.",
+  "entry_points": {
+    "hub": "dashboard/index.html",
+    "document_scaffold": "InventionEngine_Project/web_app/index.html",
+    "studio_pwa": "apps/studio-miniapp/index.html",
+    "qwen_visualizer": "apps/qwen-visualizer/index.html",
+    "workbench_api": "apps/workbench-api/run.py (http://127.0.0.1:8765)",
+    "reference_sites": "reference_sites/index.html"
+  },
+  "sources": [
+    {
+      "id": "scaffold",
+      "origin": "Generated Invention Engine document scaffold (GPT assistant)",
+      "path": "InventionEngine_Project/",
+      "sections": "00_Project_Management \u2026 12_Modules"
+    },
+    {
+      "id": "studio",
+      "origin": "Invention-Engine-Studio-main miniapp PWA",
+      "path": "apps/studio-miniapp/"
+    },
+    {
+      "id": "workbench",
+      "origin": "INVENTION_ENGINE_v1.0 local-first Python workbench",
+      "path": "apps/workbench-api/"
+    },
+    {
+      "id": "qwen",
+      "origin": "Qwen single-file HTML particle visualizer",
+      "path": "apps/qwen-visualizer/"
+    },
+    {
+      "id": "refsites",
+      "origin": "Three offline theresanaiforthat.com tool snapshots",
+      "path": "reference_sites/"
+    }
+  ],
+  "fix_log": "docs/FIX_LOG.md",
+  "merge_notes": "docs/MERGE_NOTES.md",
+  "tests": {
+    "runner": "test_pack/run_checks.py",
+    "report": "test_pack/TEST_REPORT.md"
+  }
+}

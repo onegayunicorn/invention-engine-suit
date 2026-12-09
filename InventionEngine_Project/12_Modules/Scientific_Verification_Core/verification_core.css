@@ -1,0 +1,3 @@
+/* Scientific Verification Core — reality matrix styles (placeholder) */
+.ie-matrix { width: 100%; border-collapse: collapse; font-size: 13px; }
+.ie-matrix th, .ie-matrix td { border: 1px solid #33436b; padding: 8px 10px; color: #d6e0f5; }

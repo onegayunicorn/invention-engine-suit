@@ -1,0 +1,5 @@
+{
+  "totalFailed": 0,
+  "note": "These URLs could not be saved. CORS/blocked = the server forbids cross-site reads; 404 = not on server; these are limits of offline capture, not necessarily bugs.",
+  "byReason": {}
+}

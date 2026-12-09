@@ -1,0 +1,9 @@
+/* Prototype & Simulation Core — stage timeline styles (placeholder) */
+.ie-stage {
+  display: flex; gap: 12px; align-items: center; padding: 10px 12px;
+  border: 1px solid #33436b; border-radius: 10px; margin-bottom: 8px; background: #17203a;
+}
+.ie-stage .stage-num {
+  width: 32px; height: 32px; border-radius: 50%; background: #223055;
+  color: #9dbbff; display: grid; place-items: center; font-family: monospace;
+}

@@ -1,0 +1,336 @@
+{
+  "project_id": "IE-0001",
+  "title": "Invention Engine Project",
+  "subtitle": "Imagine Beyond. Design Precisely. Prove What Works.",
+  "version": "0.1.0",
+  "created_date": "2026-12-09",
+  "last_updated": "2026-12-09",
+  "governing_principle": "Never sacrifice truth for visual impressiveness.",
+  "constitution": "constitution/master_identity.md",
+  "visual_truth_protocol": "constitution/visual_truth_protocol.md",
+  "sections": [
+    {
+      "id": "00",
+      "path": "00_Project_Management",
+      "title": "Project Management",
+      "purpose": "Master manifest, admin notes, version history",
+      "file_types": [
+        ".json",
+        ".md"
+      ]
+    },
+    {
+      "id": "01",
+      "path": "01_Invention_Overview",
+      "title": "Invention Overview",
+      "purpose": "Name, purpose, users, primary function, problem statement",
+      "file_types": [
+        ".md"
+      ]
+    },
+    {
+      "id": "02",
+      "path": "02_Concept_Exploration",
+      "title": "Concept Exploration",
+      "purpose": "Independent concept versions v01, v02, …",
+      "file_types": [
+        ".md",
+        ".png",
+        ".svg",
+        ".json"
+      ]
+    },
+    {
+      "id": "03",
+      "path": "03_Selected_Design",
+      "title": "Selected Design",
+      "purpose": "Chosen architecture, rationale, block diagram",
+      "file_types": [
+        ".md",
+        ".svg",
+        ".png"
+      ]
+    },
+    {
+      "id": "04",
+      "path": "04_Visual_Deliverables",
+      "title": "Visual Deliverables",
+      "purpose": "Eight visual modes per Master Identity §4",
+      "file_types": [
+        ".png",
+        ".svg",
+        ".pdf",
+        ".jpg",
+        ".md"
+      ]
+    },
+    {
+      "id": "05",
+      "path": "05_Component_Architecture",
+      "title": "Component Architecture",
+      "purpose": "Component registry and assembly diagrams",
+      "file_types": [
+        ".csv",
+        ".svg",
+        ".png",
+        ".md"
+      ]
+    },
+    {
+      "id": "06",
+      "path": "06_Technical_Specification",
+      "title": "Technical Specification",
+      "purpose": "Materials, dimensions, operating principles",
+      "file_types": [
+        ".md",
+        ".csv",
+        ".json"
+      ]
+    },
+    {
+      "id": "07",
+      "path": "07_Reality_Assessment",
+      "title": "Reality Assessment",
+      "purpose": "Claims classified with verification tags",
+      "file_types": [
+        ".md",
+        ".csv",
+        ".json"
+      ]
+    },
+    {
+      "id": "08",
+      "path": "08_Prototype_Development",
+      "title": "Prototype Development",
+      "purpose": "Prototype stages 01–10",
+      "file_types": [
+        ".md",
+        ".cad",
+        ".json",
+        ".csv",
+        ".png"
+      ]
+    },
+    {
+      "id": "09",
+      "path": "09_Validation",
+      "title": "Validation",
+      "purpose": "Test plan, safety requirements, success criteria",
+      "file_types": [
+        ".md",
+        ".csv",
+        ".json"
+      ]
+    },
+    {
+      "id": "10",
+      "path": "10_Next_Development_Iteration",
+      "title": "Next Development Iteration",
+      "purpose": "Improvement ideas and open questions",
+      "file_types": [
+        ".md"
+      ]
+    },
+    {
+      "id": "11",
+      "path": "11_References",
+      "title": "References",
+      "purpose": "Bibliography, standards, prior-art links",
+      "file_types": [
+        ".bib",
+        ".md",
+        ".json"
+      ]
+    },
+    {
+      "id": "12",
+      "path": "12_Modules",
+      "title": "Modules",
+      "purpose": "Reusable .js/.css modules and AI-driven intelligence cores",
+      "file_types": [
+        ".js",
+        ".css",
+        ".json",
+        ".md"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "core",
+      "path": "12_Modules/Core_Module",
+      "logic": "core_module.js",
+      "style": "core_module.css",
+      "role": "Data handling, manifest loading, UI interaction"
+    },
+    {
+      "id": "ai",
+      "path": "12_Modules/AI_Module",
+      "logic": "ai_module.js",
+      "style": "ai_module.css",
+      "role": "AI integration stubs and claim classification"
+    },
+    {
+      "id": "creative",
+      "path": "12_Modules/Creative_Invention_Core",
+      "logic": "invention_core.js",
+      "style": "invention_core.css",
+      "role": "Unconventional concept generation"
+    },
+    {
+      "id": "engineering",
+      "path": "12_Modules/Engineering_Intelligence",
+      "logic": "engineering_core.js",
+      "style": "engineering_core.css",
+      "role": "Architecture and specification builder"
+    },
+    {
+      "id": "visual",
+      "path": "12_Modules/Visual_Reality_Engine",
+      "logic": "visual_engine.js",
+      "style": "visual_engine.css",
+      "role": "Consistent multi-view visual generation"
+    },
+    {
+      "id": "verification",
+      "path": "12_Modules/Scientific_Verification_Core",
+      "logic": "verification_core.js",
+      "style": "verification_core.css",
+      "role": "Plausibility and evidence classification"
+    },
+    {
+      "id": "prototype",
+      "path": "12_Modules/Prototype_Simulation_Core",
+      "logic": "prototype_core.js",
+      "style": "prototype_core.css",
+      "role": "Stages 01–10 tracker and simulation inputs"
+    }
+  ],
+  "visual_modes": [
+    {
+      "mode": 1,
+      "key": "MODE_1_Concept_Art",
+      "title": "Concept Art"
+    },
+    {
+      "mode": 2,
+      "key": "MODE_2_Photorealistic_Render",
+      "title": "Photorealistic Render"
+    },
+    {
+      "mode": 3,
+      "key": "MODE_3_Engineering_View",
+      "title": "Engineering View"
+    },
+    {
+      "mode": 4,
+      "key": "MODE_4_Exploded_View",
+      "title": "Exploded View"
+    },
+    {
+      "mode": 5,
+      "key": "MODE_5_Blueprint",
+      "title": "Blueprint"
+    },
+    {
+      "mode": 6,
+      "key": "MODE_6_Prototype_Mockup",
+      "title": "Prototype Mockup"
+    },
+    {
+      "mode": 7,
+      "key": "MODE_7_System_Diagram",
+      "title": "System Diagram"
+    },
+    {
+      "mode": 8,
+      "key": "MODE_8_Experimental_Visualization",
+      "title": "Experimental Visualization"
+    }
+  ],
+  "reality_tags": [
+    {
+      "tag": "VERIFIED",
+      "meaning": "Supported by established evidence or reliable documentation"
+    },
+    {
+      "tag": "ESTABLISHED",
+      "meaning": "Consistent with accepted scientific and engineering principles"
+    },
+    {
+      "tag": "CALCULATED",
+      "meaning": "Derived from stated inputs, assumptions and calculations"
+    },
+    {
+      "tag": "ESTIMATED",
+      "meaning": "Reasoned approximation requiring confirmation"
+    },
+    {
+      "tag": "HYPOTHETICAL",
+      "meaning": "Plausible proposal without sufficient experimental validation"
+    },
+    {
+      "tag": "SPECULATIVE",
+      "meaning": "Exploratory concept requiring major research or a breakthrough"
+    },
+    {
+      "tag": "UNKNOWN",
+      "meaning": "Insufficient information to determine feasibility"
+    }
+  ],
+  "commands": [
+    {
+      "command": "/invent",
+      "function": "Generate new invention concepts"
+    },
+    {
+      "command": "/explore",
+      "function": "Explore unconventional possibilities"
+    },
+    {
+      "command": "/render",
+      "function": "Generate a visual representation"
+    },
+    {
+      "command": "/blueprint",
+      "function": "Create technical drawing specifications"
+    },
+    {
+      "command": "/explode",
+      "function": "Create exploded assembly views"
+    },
+    {
+      "command": "/analyze",
+      "function": "Examine scientific and engineering plausibility"
+    },
+    {
+      "command": "/simulate",
+      "function": "Develop a simulation model"
+    },
+    {
+      "command": "/prototype",
+      "function": "Develop a physical prototype plan"
+    },
+    {
+      "command": "/compare",
+      "function": "Compare competing designs"
+    },
+    {
+      "command": "/refine",
+      "function": "Improve an existing invention"
+    },
+    {
+      "command": "/validate",
+      "function": "Identify tests and verification requirements"
+    },
+    {
+      "command": "/export",
+      "function": "Prepare the invention documentation package"
+    }
+  ],
+  "web_app": {
+    "entry": "web_app/index.html",
+    "framework": "vanilla html/js/css",
+    "data": "web_app/assets/data/"
+  }
+}

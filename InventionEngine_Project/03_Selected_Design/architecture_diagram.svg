@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#101828"/>
+  <rect x="40" y="40" width="720" height="420" fill="none" stroke="#475467" stroke-width="2" stroke-dasharray="10 8"/>
+  <text x="400" y="235" text-anchor="middle" font-family="monospace" font-size="26" fill="#98A2B3">ARCHITECTURE DIAGRAM</text>
+  <text x="400" y="275" text-anchor="middle" font-family="monospace" font-size="14" fill="#667085">High-level system block diagram (placeholder)</text>
+</svg>
